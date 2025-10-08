@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GasFlow Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#066fef",
+            "background-light": "#f5f7f8",
+            "background-dark": "#0f1823",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col justify-between">
+<div class="flex-grow">
+<header class="flex items-center p-4">
+<button class="text-slate-800 dark:text-white" onclick="window.location.href='profile_screen_1.html'">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold text-slate-900 dark:text-white pr-6">Profile</h1>
+</header>
+<main class="p-4">
+<div class="flex flex-col items-center gap-4 mb-8">
+<div class="w-32 h-32 rounded-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAmX2qsN1JW8tkVnH0v2vpa3cP3nq8UVB618htqE4LbZe4osWNrgOp55QJTf1hmyG-U7N3741as39_Xb-CipsXJgfXyzAWM-CMP9pTpg0g2G1beXwlSIj6hHq02dt2RaiEDuvwkfKX94Nu-YmHn-fnnCgozhkaV-3UIwGkzDoZaLXZ56dxJi-19Yf7HUyEUbFGRoMTi9GMojzOhmEL5Z1sqpcqKUWy46BgKZOqyMiOXsF06bno0WmquCruJ1WRWyw7n79vYs0FM1PA');"></div>
+<div class="text-center">
+<p class="text-xl font-bold text-slate-900 dark:text-white">Ethan Carter</p>
+<p class="text-slate-500 dark:text-slate-400">+1 (555) 123-4567</p>
+</div>
+</div>
+<div class="space-y-2">
+<a class="flex items-center gap-4 rounded-lg bg-white dark:bg-slate-800/50 p-4 transition-colors hover:bg-slate-100 dark:hover:bg-slate-800" href="delivery_details_screen.html">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<p class="flex-1 text-base font-medium text-slate-800 dark:text-slate-200">Manage Addresses</p>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 rounded-lg bg-white dark:bg-slate-800/50 p-4 transition-colors hover:bg-slate-100 dark:hover:bg-slate-800" href="payment_and_checkout_screen.html">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">payment</span>
+</div>
+<p class="flex-1 text-base font-medium text-slate-800 dark:text-slate-200">Payment Methods</p>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 rounded-lg bg-white dark:bg-slate-800/50 p-4 transition-colors hover:bg-slate-100 dark:hover:bg-slate-800" href="my_orders_screen.html">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">history</span>
+</div>
+<p class="flex-1 text-base font-medium text-slate-800 dark:text-slate-200">Order History</p>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 rounded-lg bg-white dark:bg-slate-800/50 p-4 transition-colors hover:bg-slate-100 dark:hover:bg-slate-800" href="#">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">help_outline</span>
+</div>
+<p class="flex-1 text-base font-medium text-slate-800 dark:text-slate-200">Help &amp; Support</p>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 rounded-lg bg-white dark:bg-slate-800/50 p-4 transition-colors hover:bg-slate-100 dark:hover:bg-slate-800" href="#">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">shield</span>
+</div>
+<p class="flex-1 text-base font-medium text-slate-800 dark:text-slate-200">Safety Guide</p>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 rounded-lg bg-white dark:bg-slate-800/50 p-4 transition-colors hover:bg-slate-100 dark:hover:bg-slate-800" href="login_sign_up_screen.html">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-red-500/10 text-red-500">
+<span class="material-symbols-outlined">logout</span>
+</div>
+<p class="flex-1 text-base font-medium text-red-500">Logout</p>
+</a>
+</div>
+</main>
+</div>
+<footer class="sticky bottom-0 border-t border-slate-200/80 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<nav class="flex justify-around px-4 pt-2 pb-5">
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="home_screen.html">
+<span class="material-symbols-outlined">home</span>
+<p class="text-xs font-medium">Home</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="my_orders_screen.html">
+<span class="material-symbols-outlined">local_shipping</span>
+<p class="text-xs font-medium">My Orders</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<p class="text-xs font-medium">Profile</p>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>

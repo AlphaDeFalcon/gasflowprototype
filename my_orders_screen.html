@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GasFlow - Order History</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#066fef",
+            "background-light": "#f5f7f8",
+            "background-dark": "#0f1823",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col justify-between overflow-x-hidden">
+<div class="flex-grow">
+<header class="sticky top-0 z-10 flex items-center justify-between border-b border-primary/20 bg-background-light/80 p-4 backdrop-blur-sm dark:border-primary/30 dark:bg-background-dark/80">
+<button class="flex size-10 items-center justify-center rounded-full text-gray-700 hover:bg-primary/10 dark:text-gray-300 dark:hover:bg-primary/20" onclick="window.location.href='home_screen.html'">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold">My Orders</h1>
+<div class="size-10"></div>
+</header>
+<div class="p-4">
+<div class="flex rounded-lg bg-primary/10 p-1 dark:bg-primary/20">
+<label class="flex-1 cursor-pointer">
+<input checked="" class="peer sr-only" name="order-type" type="radio"/>
+<div class="rounded-md bg-transparent py-2 text-center text-sm font-medium text-gray-600 peer-checked:bg-primary peer-checked:text-white dark:text-gray-400">
+              Ongoing
+            </div>
+</label>
+<label class="flex-1 cursor-pointer">
+<input class="peer sr-only" name="order-type" type="radio"/>
+<div class="rounded-md bg-transparent py-2 text-center text-sm font-medium text-gray-600 peer-checked:bg-primary peer-checked:text-white dark:text-gray-400">
+              Past Orders
+            </div>
+</label>
+</div>
+</div>
+<div class="p-4">
+<div class="flex flex-col gap-4 rounded-xl bg-white p-4 shadow-sm dark:bg-background-dark/50">
+<div class="flex items-start justify-between gap-4">
+<div class="flex flex-col gap-1.5">
+<p class="text-sm text-gray-500 dark:text-gray-400">Order #12345</p>
+<p class="text-base font-bold text-gray-900 dark:text-white">2 LPG Cylinders</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Estimated Delivery: 10:00 - 11:00 AM</p>
+</div>
+<div class="h-20 w-20 flex-shrink-0 rounded-lg bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAudpsiDOMnmb462lSMzczgf0brAQp4hCyV229FkRTPEHrW338GrFg_OAiSyGGtqnSVuC18C2VecuxlmJKQijw3TPwBaTOU3SbUiz_1K9CVn2be_Z7S607yDJjac1YK-v-XAvVQ8Ivt-eoxVsftg_S75cO2ouB6Y6Wwo_roSJoFv6Hm6-lYAxq7xOaFaPxK2ZhkKlTk_D4PvkEizzLzdnZnNOx-bIQGwTjWr8tihc1F6rRorSssrId87s6OSbYKeX24Xr8s1p6YwhE");'></div>
+</div>
+<button class="flex w-full items-center justify-center gap-2 rounded-lg bg-primary py-3 text-sm font-medium text-white" onclick="window.location.href='live_tracking_screen.html'">
+<span>Track Order</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="hidden p-4">
+<div class="mb-3 flex items-center justify-between gap-4 rounded-xl bg-white p-4 shadow-sm dark:bg-background-dark/50">
+<div class="flex items-center gap-4">
+<div class="flex size-12 items-center justify-center rounded-full bg-primary/10 text-primary dark:bg-primary/20">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<div class="flex flex-col">
+<p class="font-semibold text-gray-900 dark:text-white">Order #12344</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">2 LPG Cylinders</p>
+<p class="text-xs text-gray-400 dark:text-gray-500">Delivered on Oct 26, 2023</p>
+</div>
+</div>
+<p class="text-base font-bold text-gray-900 dark:text-white">$30.00</p>
+</div>
+<div class="mb-3 flex items-center justify-between gap-4 rounded-xl bg-white p-4 shadow-sm dark:bg-background-dark/50">
+<div class="flex items-center gap-4">
+<div class="flex size-12 items-center justify-center rounded-full bg-primary/10 text-primary dark:bg-primary/20">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<div class="flex flex-col">
+<p class="font-semibold text-gray-900 dark:text-white">Order #12343</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">1 LPG Cylinder</p>
+<p class="text-xs text-gray-400 dark:text-gray-500">Delivered on Oct 24, 2023</p>
+</div>
+</div>
+<p class="text-base font-bold text-gray-900 dark:text-white">$15.00</p>
+</div>
+<div class="mb-3 flex items-center justify-between gap-4 rounded-xl bg-white p-4 shadow-sm dark:bg-background-dark/50">
+<div class="flex items-center gap-4">
+<div class="flex size-12 items-center justify-center rounded-full bg-primary/10 text-primary dark:bg-primary/20">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<div class="flex flex-col">
+<p class="font-semibold text-gray-900 dark:text-white">Order #12342</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">2 LPG Cylinders</p>
+<p class="text-xs text-gray-400 dark:text-gray-500">Cancelled on Oct 21, 2023</p>
+</div>
+</div>
+<p class="text-base font-bold text-gray-900 dark:text-white">$30.00</p>
+</div>
+</div>
+</div>
+<nav class="sticky bottom-0 border-t border-primary/20 bg-background-light/90 pb-3 pt-2 backdrop-blur-sm dark:border-primary/30 dark:bg-background-dark/90">
+<div class="mx-auto flex max-w-md justify-around">
+<a class="flex flex-col items-center gap-1 text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="home_screen.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">local_shipping</span>
+<span class="text-xs font-medium">My Orders</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="profile_screen_1.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</div>
+</nav>
+</div>
+
+
+</body></html>

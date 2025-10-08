@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GasFlow - Delivery Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#066fef",
+            "background-light": "#f5f7f8",
+            "background-dark": "#0f1823",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .radio-group input[type="radio"] {
+      display: none;
+    }
+    .radio-group input[type="radio"]:checked + label {
+      border-color: #066fef;
+      background-color: #066fef1a;}
+    .radio-group input[type="radio"]:checked + label .custom-radio {
+      border-color: #066fef;
+    }
+    .radio-group input[type="radio"]:checked + label .custom-radio span {
+      transform: scale(1);
+    }
+    .dark .radio-group input[type="radio"]:checked + label {
+      background-color: #066fef26;}
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="min-h-screen flex flex-col justify-between">
+<div>
+<header class="p-4 flex items-center">
+<button class="text-slate-800 dark:text-white p-2 -ml-2" onclick="window.location.href='order_details_screen.html'">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path></svg>
+</button>
+<h1 class="text-xl font-bold text-slate-900 dark:text-white text-center flex-1 pr-6">Delivery Details</h1>
+</header>
+<div class="px-4 space-y-4">
+<h2 class="text-lg font-semibold text-slate-800 dark:text-slate-200">Saved Addresses</h2>
+<div class="radio-group space-y-3">
+<div>
+<input checked="" id="home-address" name="address" type="radio" value="home"/>
+<label class="flex items-center gap-4 p-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 cursor-pointer transition-all" for="home-address">
+<div class="flex-shrink-0 bg-primary/10 dark:bg-primary/20 p-3 rounded-full">
+<svg class="w-6 h-6 text-primary" fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M218.83,103.77l-80-75.48a1.14,1.14,0,0,1-.11-.11,16,16,0,0,0-21.53,0l-.11.11L37.17,103.77A16,16,0,0,0,32,115.55V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V160h32v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V115.55A16,16,0,0,0,218.83,103.77ZM208,208H160V160a16,16,0,0,0-16-16H112a16,16,0,0,0-16,16v48H48V115.55l.11-.1L128,40l79.9,75.43.11.1Z"></path></svg>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-slate-900 dark:text-white">Home</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">123 Maple Street, Apt 4B</p>
+</div>
+<div class="custom-radio w-6 h-6 flex-shrink-0 border-2 border-slate-300 dark:border-slate-600 rounded-full flex items-center justify-center transition-all">
+<span class="w-3 h-3 bg-primary rounded-full transform scale-0 transition-transform"></span>
+</div>
+</label>
+</div>
+<div>
+<input id="office-address" name="address" type="radio" value="office"/>
+<label class="flex items-center gap-4 p-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 cursor-pointer transition-all" for="office-address">
+<div class="flex-shrink-0 bg-primary/10 dark:bg-primary/20 p-3 rounded-full">
+<svg class="w-6 h-6 text-primary" fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,72v41.61A184,184,0,0,1,128,136a184.07,184.07,0,0,1-88-22.38V72Zm0,128H40V131.64A200.19,200.19,0,0,0,128,152a200.25,200.25,0,0,0,88-20.37V200ZM104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112Z"></path></svg>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-slate-900 dark:text-white">Office</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">456 Oak Avenue, Unit 2C</p>
+</div>
+<div class="custom-radio w-6 h-6 flex-shrink-0 border-2 border-slate-300 dark:border-slate-600 rounded-full flex items-center justify-center transition-all">
+<span class="w-3 h-3 bg-primary rounded-full transform scale-0 transition-transform"></span>
+</div>
+</label>
+</div>
+</div>
+<button class="w-full flex items-center gap-4 p-4 rounded-xl border border-dashed border-slate-300 dark:border-slate-600 bg-transparent text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" onclick="window.location.href='add_new_address.html'">
+<div class="flex-shrink-0 bg-slate-200 dark:bg-slate-700 p-3 rounded-full">
+<svg class="w-6 h-6 text-slate-600 dark:text-slate-300" fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path></svg>
+</div>
+<span class="font-medium">Add a New Address</span>
+</button>
+</div>
+<div class="px-4 mt-8 space-y-4">
+<h2 class="text-lg font-semibold text-slate-800 dark:text-slate-200">Delivery Time</h2>
+<div class="radio-group space-y-3">
+<div>
+<input checked="" id="asap-delivery" name="delivery-time" type="radio" value="asap"/>
+<label class="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 cursor-pointer transition-all" for="asap-delivery">
+<div class="flex-1">
+<p class="font-semibold text-slate-900 dark:text-white">ASAP</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Est. 45 min</p>
+</div>
+<div class="custom-radio w-6 h-6 flex-shrink-0 border-2 border-slate-300 dark:border-slate-600 rounded-full flex items-center justify-center transition-all">
+<span class="w-3 h-3 bg-primary rounded-full transform scale-0 transition-transform"></span>
+</div>
+</label>
+</div>
+<div>
+<input id="schedule-delivery" name="delivery-time" type="radio" value="schedule"/>
+<label class="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 cursor-pointer transition-all" for="schedule-delivery">
+<div>
+<p class="font-semibold text-slate-900 dark:text-white">Schedule for Later</p>
+</div>
+<div class="custom-radio w-6 h-6 flex-shrink-0 border-2 border-slate-300 dark:border-slate-600 rounded-full flex items-center justify-center transition-all">
+<span class="w-3 h-3 bg-primary rounded-full transform scale-0 transition-transform"></span>
+</div>
+</label>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 pb-6 bg-background-light dark:bg-background-dark sticky bottom-0">
+<button class="w-full h-12 px-6 rounded-lg bg-primary text-white font-bold text-base flex items-center justify-center shadow-lg shadow-primary/30 hover:bg-primary/90 transition-all" onclick="window.location.href='payment_and_checkout_screen.html'">
+        Proceed to Payment
+      </button>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add New Address</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet"/>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#066fef",
+            "background-light": "#f5f7f8",
+            "background-dark": "#0f1823",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+  <div class="flex flex-col h-screen justify-between">
+    <header class="p-4 flex items-center">
+      <button class="p-2 rounded-full text-gray-600 dark:text-gray-400" onclick="window.location.href='delivery_details_screen.html'">
+        <svg class="feather feather-arrow-left" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+          <line x1="19" x2="5" y1="12" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+      </button>
+      <h1 class="text-xl font-bold text-center flex-grow pr-10 text-gray-900 dark:text-white">Add New Address</h1>
+    </header>
+    <main class="px-4 py-6 flex-grow">
+      <form class="space-y-6">
+        <div>
+          <label class="block text-sm font-medium mb-2" for="address-line">Address Line</label>
+          <input class="w-full h-14 px-4 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-lg text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 focus:ring-2 focus:ring-primary" id="address-line" name="address-line" placeholder="Enter address line" type="text"/>
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-2" for="city">City</label>
+          <input class="w-full h-14 px-4 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-lg text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 focus:ring-2 focus:ring-primary" id="city" name="city" placeholder="Enter city" type="text"/>
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-2" for="region">Region</label>
+          <input class="w-full h-14 px-4 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-lg text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 focus:ring-2 focus:ring-primary" id="region" name="region" placeholder="Enter region" type="text"/>
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-2" for="instructions">Delivery Instructions (Optional)</label>
+          <textarea class="w-full px-4 py-3 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-lg text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 focus:ring-2 focus:ring-primary" id="instructions" name="instructions" placeholder="Any special instructions"></textarea>
+        </div>
+      </form>
+    </main>
+    <footer class="p-4 bg-background-light dark:bg-background-dark">
+      <button class="w-full bg-primary text-white font-bold py-4 rounded-xl text-lg hover:bg-primary/90 transition-colors" onclick="window.location.href='delivery_details_screen.html'">
+        Save Address
+      </button>
+    </footer>
+  </div>
+</body>
+</html>
